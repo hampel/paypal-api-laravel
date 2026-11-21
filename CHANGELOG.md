@@ -1,6 +1,6 @@
 # CHANGELOG
 
-## Unreleased
+## 0.1.1 (2026-11-22)
 
 - Allows `hampel/paypal-api` `^0.2` as well as `^0.1`
 
