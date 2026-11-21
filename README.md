@@ -319,8 +319,9 @@ this traffic. The core package logs every request at `debug` through PSR-3.
 
 ## Versioning
 
-This package requires `hampel/paypal-api` `^0.1`. That package is 0.x, so its public API can
-change in a minor release; this package constrains it narrowly and expects to bump.
+This package requires `hampel/paypal-api` `^0.1|^0.2`. That package is 0.x, so its public API
+can change in a minor release; this package names each minor it has been tested against, and adds
+the next one only once it passes.
 
 ## License
 
