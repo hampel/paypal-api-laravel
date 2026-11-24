@@ -1,5 +1,10 @@
 # CHANGELOG
 
+## Unreleased
+
+- Requires `guzzlehttp/guzzle` `^7.15.2|^8.1` and `guzzlehttp/psr7` `^2.13|^3.1`, the lowest
+  releases Composer will install
+
 ## 0.1.1 (2026-11-22)
 
 - Allows `hampel/paypal-api` `^0.2` as well as `^0.1`

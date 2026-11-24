@@ -141,6 +141,11 @@ a release affected by a published security advisory, so on 2026-11-18 nothing be
 new advisory covers the floor, the `--prefer-lowest` job fails to resolve; raise the floor to
 what resolves, and re-run the suite and PHPStan there on PHP 8.3.
 
+**Guzzle and PSR-7 are floored the same way**, at `^7.15.2|^8.1` and `^2.13|^3.1`, measured on
+2026-11-24: Guzzle 7.15.1 and 8.0.0 and PSR-7 2.12.0 are blocked, and PSR-7 3.0.0 resolves
+beside no Guzzle that is not. When re-measuring a PSR-7 2.x release, ask for Guzzle 7 with it: a
+lock holding Guzzle 8 needs PSR-7 3, and the refusal that produces says nothing about advisories.
+
 ## Git
 
 Commit freely; never push.
