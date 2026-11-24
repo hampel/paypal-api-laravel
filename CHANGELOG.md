@@ -1,6 +1,6 @@
 # CHANGELOG
 
-## Unreleased
+## 0.1.2 (2026-11-24)
 
 - Requires `guzzlehttp/guzzle` `^7.15.2|^8.1` and `guzzlehttp/psr7` `^2.13|^3.1`, the lowest
   releases Composer will install
